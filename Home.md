@@ -4,7 +4,7 @@
 
 ## What is Easy-JS?
 
-Easy-JS makes Javascript even easier to use! Almost every basic Javascript function is re-written in plain english. Want to get an element on the web page by it's Id? Easy-JS makes it easy! Just throw in getId('Id'); Our goal is to make coding as simple as possible. The hardest part to coding tends to be learning the documentation / syntax for a new language or framework, with Easy-JS we cut that out and allow you to write your functions and method in plain english. Learn more on our [Documentation](www.easyjs.org/doc) page.
+Easy-JS makes Javascript even easier to use! Almost every basic Javascript function is re-written in plain english. Want to get an element on the web page by it's Id? Easy-JS makes it easy! Just throw in getId('Id'); Our goal is to make coding as simple as possible. The hardest part to coding tends to be learning the documentation / syntax for a new language or framework, with Easy-JS we cut that out and allow you to write your functions and method in plain english. Learn more on our [Documentation](http://www.easyjs.org/doc) page.
 
 <br/>
 
