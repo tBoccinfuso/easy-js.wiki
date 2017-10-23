@@ -1,1 +1,1 @@
-[Easy-JS](www.easyjs.org)
+[Visit our website](http://www.easyjs.org)
